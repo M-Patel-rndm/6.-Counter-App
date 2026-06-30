@@ -1,0 +1,4 @@
+body{font-family:Arial;background:#f4f4f4}
+.box{text-align:center;margin:100px auto;width:320px;padding:20px;background:white;border-radius:8px}
+button{margin:8px;padding:10px 15px}
+.warn{color:red;font-weight:bold}
